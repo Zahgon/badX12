@@ -54,7 +54,7 @@ class EDIDocument:
 
     def format_as_edi(self):
         """Format this document as EDI and return it as a string"""
-        return self.interchange.format_as_edi(self.config)
+        pass
 
     def validate(self):
         """Validate this document and return a validation report"""

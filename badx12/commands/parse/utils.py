@@ -30,8 +30,8 @@ def _parse_params(dict_obj, export_type, output_dir):
 
 
 def _json(dict_obj):
-    return json.dumps(dict_obj, indent=2)
+    pass
 
 
 def _xml(dict_obj):
-    return dicttoxml(dict_obj)
+    pass

@@ -14,10 +14,7 @@ class Envelope(object):
         :param document_configuration: config for formatting.
         :return: document as a string of EDI.
         """
-        document = self.header.format_as_edi(document_configuration)
-        document += self._format_body_as_edi(document_configuration)
-        document += self.trailer.format_as_edi(document_configuration)
-        return document
+        pass
 
     def _format_body_as_edi(self, document_configuration):
         """
@@ -26,10 +23,7 @@ class Envelope(object):
         :param document_configuration: config for formatting.
         :return: document as a string of EDI.
         """
-        document = ""
-        for item in self.body:
-            document += item.format_as_edi(document_configuration)
-        return document
+        pass
 
     def validate(self, report):
         """
